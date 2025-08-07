@@ -1,6 +1,6 @@
 {
   "name": "@hostedenv/lib_node-logger",
-  "version": "1.0.1",
+  "version": "1.0.2-pre.1754538992",
   "description": "Structured logging library for NodeJs applications",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
