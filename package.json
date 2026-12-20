@@ -1,7 +1,7 @@
 {
   "name": "@hostedenv/lib_node-logger",
   "version": "1.0.3-pre.1755135164",
-  "description": "Structured logging library for NodeJs applications",
+  "description": "Structured logging library for Hostedenv Node.js services",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "scripts": {
@@ -29,7 +29,7 @@
     "type": "git",
     "url": "git+https://github.com/hostedenv/lib_node-logger.git"
   },
-  "license": "SEE LICENSE IN LICENSE",
+  "license": "MIT",
   "devDependencies": {
     "@commitlint/cli": "^19.8.1",
     "@commitlint/config-conventional": "^19.8.1",

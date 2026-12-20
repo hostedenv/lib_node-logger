@@ -76,11 +76,13 @@ export class Logger implements ILogger {
    * @param error The raw error
    * @param metadata Optional metadata to include with the log message
    */
-  public error(message: string, error: Error, metadata?: Record<string, unknown>): void {
+  public error(message: string, error: unknown, metadata?: Record<string, unknown>): void {
+    const err = error instanceof Error ? error : new Error(String(error));
     this.log(LogLevel.ERROR, message, {
-      name: error.name,
-      message: error.message,
-      stack: error.stack,
+      ...this.metadata,
+      name: err.name,
+      message: err.message,
+      stack: err.stack,
       ...metadata,
     });
   }

@@ -285,4 +285,4 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) for more details on commit message guid
 
 ## License
 
-Proprietary - This software is the confidential and proprietary information of Hostedenv Software. See the [LICENSE](./LICENSE) file for details.
+MIT. See the [LICENSE](./LICENSE) file for details.

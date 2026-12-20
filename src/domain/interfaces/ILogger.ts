@@ -40,7 +40,7 @@ export interface ILogger {
    * @param error The raw error
    * @param metadata Optional metadata to include with the log message
    */
-  error(message: string, error: Error, metadata?: Record<string, unknown>): void;
+  error(message: string, error: unknown, metadata?: Record<string, unknown>): void;
 
   /**
    * Log a message at the FATAL level.
